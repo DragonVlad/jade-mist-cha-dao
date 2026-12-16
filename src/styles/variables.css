@@ -1,0 +1,48 @@
+:root {
+    /* Surfaces */
+    --color-bg-main: #F5F2EB;
+    --color-bg-secondary: #EAE4D7;
+    --color-bg-elevated: #FAF8F3;
+    --color-bg-dark: #1A201C;
+    --color-bg-dark-surface: #242C27;
+
+    /* Typography colors */
+    --color-text-primary: #1F2421;
+    --color-text-secondary: #565F58;
+    --color-text-muted: #848D86;
+    --color-text-inverse: #F5F2EB;
+    --color-text-inverse-muted: #B8C0B9;
+
+    /* Brand & Tea accents */
+    --color-accent-primary: #43644B;
+    --color-accent-hover: #324D39;
+    --color-accent-soft: #DCE4DC;
+    --color-accent-border: #8FA694;
+
+    --color-seal-red: #9E3B33;
+    --color-bamboo-gold: #B68A54;
+
+    /* Borders & Shadows */
+    --color-border-subtle: rgba(31, 36, 33, 0.12);
+    --color-border-light: rgba(245, 242, 235, 0.15);
+    --shadow-card: 0 12px 32px rgba(26, 32, 28, 0.08);
+
+    /* Font families */
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    /* Fluid type scale */
+    --fs-h1: clamp(2.75rem, 2rem + 3vw, 4.75rem);
+    --fs-h2: clamp(2.15rem, 1.6rem + 2vw, 3.5rem);
+    --fs-h3: clamp(1.45rem, 1.25rem + 0.6vw, 1.85rem);
+    --fs-body: clamp(1.0625rem, 1rem + 0.25vw, 1.2rem);
+    --fs-small: 0.95rem;
+
+    /* Layout & Motion */
+    --container-width: 1240px;
+    --container-padding: clamp(1rem, 3vw, 2.5rem);
+    --section-gap: clamp(4rem, 8vw, 7.5rem);
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --transition: 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}

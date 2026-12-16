@@ -1,13 +1,96 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>jade-mist-cha-dao</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:opsz,wght@14..32,100..900&display=swap"
+    rel="stylesheet">
+  <title>jade-mist-cha-dao</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Jade Mist — Cha Dao">
+        <svg class="logo__mark" width="42" height="42" viewBox="0 0 40 40" fill="none" xmlns="http://w3.org"
+          aria-hidden="true">
+          <rect width="40" height="40" rx="5" fill="#9E3B33" />
+          <rect x="3.5" y="3.5" width="33" height="33" rx="3" stroke="#F5F2EB" stroke-opacity="0.4" stroke-width="1" />
+          <path d="M15.5 16.5C15.5 14.5 17 13.5 17 11.5" stroke="#B68A54" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M20 15.5C20 13 21.5 12 21.5 9.5" stroke="#F5F2EB" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M24.5 16.5C24.5 14.5 26 13.5 26 11.5" stroke="#B68A54" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M10.5 19.5H29.5C29.5 25.2 25.5 29 20 29C14.5 29 10.5 25.2 10.5 19.5Z" stroke="#F5F2EB"
+            stroke-width="1.6" stroke-linejoin="round" />
+          <path d="M16.5 29.5H23.5" stroke="#F5F2EB" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+
+        <div class="logo__text">
+          <span class="logo__main">JADE MIST</span>
+          <span class="logo__sub">Cha Dao</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <ul class="nav__list">
+          <li><a href="#dynasties" class="nav__link">Heritage</a></li>
+          <li><a href="#ceremonies" class="nav__link">Ceremonies</a></li>
+          <li><a href="#tea-atlas" class="nav__link">Six Teas</a></li>
+          <li><a href="#space" class="nav__link">Space</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <span class="header__status">
+          <span class="header__dot" aria-hidden="true"></span>
+          Tea House · 11:00–22:00
+        </span>
+        <button type="button" class="btn btn--outline" data-modal-open="booking">
+          Book a Session
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">4,500 Years of Living Heritage</span>
+          <h1 class="hero__title">The Art of Stillness in Every Bowl</h1>
+          <p class="hero__desc">
+            Step into the quiet philosophy of Chinese tea culture — from Tang dynasty fire-boiled brews to the mindful
+            infusions
+            of Gongfu Cha.
+          </p>
+
+          <blockquote class="hero__quote">
+            <p>“Tea tempers the spirit and harmonizes the mind, awakening quiet clarity.”</p>
+            <cite>— Lu Yu, The Classic of Tea (760 AD)</cite>
+          </blockquote>
+
+          <div class="hero__actions">
+            <a href="#ceremonies" class="btn btn--primary">Explore Ceremonies</a>
+            <a href="#tea-atlas" class="btn btn--ghost">Discover Tea Atlas</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__frame">
+            <img src="/src/assets/images/hero-tea.jpg" alt="Traditional Chinese Yixing teapot on bamboo tea tray"
+              width="720" height="540">
+            <span class="hero__kanji" aria-hidden="true">茶禅一味</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>
