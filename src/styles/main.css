@@ -1,4 +1,10 @@
 /* Base */
+body {
+    background-color: var(--color-bg-main);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+}
+
 .container {
     width: min(100% - var(--container-padding) * 2, var(--container-width));
     margin-inline: auto;
@@ -133,12 +139,6 @@
     transform-origin: left;
 }
 
-.header__actions {
-    display: flex;
-    align-items: center;
-    gap: 1.5rem;
-}
-
 .header__status {
     display: inline-flex;
     align-items: center;
@@ -174,12 +174,12 @@
 /* Hero */
 .hero {
     position: relative;
-    min-height: calc(100dvh - 5.5rem);
+    min-height: calc(100dvh - 8rem);
     display: flex;
     align-items: center;
     background-color: var(--color-bg-main);
     color: var(--color-text-primary);
-    padding-block: clamp(1.5rem, 3vw, 2.75rem);
+    padding-block: 1rem 1.75rem;
     overflow: hidden;
 }
 
@@ -200,9 +200,9 @@
 
 .hero__grid {
     display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
+    grid-template-columns: 1.12fr 0.88fr;
     align-items: center;
-    gap: clamp(2rem, 5vw, 4.5rem);
+    gap: clamp(2rem, 4vw, 3.75rem);
 }
 
 .hero__content {
@@ -214,12 +214,12 @@
     display: inline-flex;
     align-items: center;
     gap: 0.75rem;
-    font-size: var(--fs-small);
+    font-size: 0.9rem;
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.14em;
-    color: var(--color-accent-primary);
-    margin-bottom: 1rem;
+    color: var(--color-bamboo-gold);
+    margin-bottom: 0.85rem;
 }
 
 .eyebrow::before {
@@ -233,30 +233,34 @@
     font-family: var(--font-serif);
     font-size: var(--fs-h1);
     font-weight: 500;
-    line-height: 1.08;
+    line-height: 1.05;
     color: var(--color-text-primary);
-    margin-bottom: 1.5rem;
+    margin-bottom: 0.9rem;
 }
 
 .hero__desc {
-    font-size: var(--fs-body);
+    font-size: 1.15rem;
+    line-height: 1.5;
     color: var(--color-text-secondary);
-    max-width: 48ch;
-    margin-bottom: 1.5rem;
+    max-width: 54ch;
+    margin-bottom: 1.1rem;
 }
 
 .hero__quote {
-    margin-bottom: 2.25rem;
-    padding-left: 1.15rem;
-    border-left: 2px solid var(--color-bamboo-gold);
-    max-width: 44ch;
+    margin-bottom: 1.35rem;
+    padding: 0.7rem 1.15rem;
+    background-color: rgba(250, 248, 243, 0.75);
+    border: 1px solid var(--color-border-subtle);
+    border-left: 3px solid var(--color-bamboo-gold);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    max-width: 54ch;
 }
 
 .hero__quote p {
     font-family: var(--font-serif);
     font-style: italic;
-    font-size: 1.2rem;
-    line-height: 1.45;
+    font-size: 1.32rem;
+    line-height: 1.42;
     color: var(--color-text-primary);
     margin-bottom: 0.35rem;
 }
@@ -264,7 +268,7 @@
 .hero__quote cite {
     display: block;
     font-style: normal;
-    font-size: 0.875rem;
+    font-size: 0.95rem;
     letter-spacing: 0.04em;
     color: var(--color-text-muted);
 }
@@ -273,29 +277,52 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 1.5rem;
+    gap: 1rem;
+}
+
+.hero__actions .btn {
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    padding: 0.78rem 1.5rem;
 }
 
 .btn--primary {
     background-color: var(--color-accent-primary);
     color: var(--color-text-inverse);
+    border: 1.5px solid var(--color-accent-primary);
 }
 
 .btn--primary:hover {
     background-color: var(--color-accent-hover);
+    border-color: var(--color-accent-hover);
 }
 
 .btn--ghost {
-    color: var(--color-text-primary);
-    border-bottom: 1px solid var(--color-border-subtle);
-    border-radius: 0;
-    padding-inline: 0.25rem;
-    padding-block: 0.5rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background-color: transparent;
+    color: var(--color-accent-primary);
+    border: 1.5px solid var(--color-accent-primary);
+    border-radius: var(--radius-sm);
+    box-shadow: none;
+}
+
+.btn--ghost::after {
+    content: '→';
+    transition: transform var(--transition);
 }
 
 .btn--ghost:hover {
-    color: var(--color-accent-primary);
-    border-color: var(--color-accent-primary);
+    background-color: rgba(67, 100, 75, 0.1);
+    color: var(--color-accent-hover);
+    border-color: var(--color-accent-hover);
+}
+
+.btn--ghost:hover::after {
+    transform: translateX(4px);
 }
 
 .hero__visual {
@@ -326,10 +353,11 @@
     writing-mode: vertical-rl;
     background-color: var(--color-bg-elevated);
     color: var(--color-seal-red);
-    border: 1px solid var(--color-border-subtle);
-    padding: 0.75rem 0.45rem;
+    border: 1px solid rgba(158, 59, 51, 0.22);
+    padding: 0.7rem 0.42rem;
     font-family: var(--font-serif);
     font-size: 0.95rem;
+    font-weight: 500;
     letter-spacing: 0.25em;
     box-shadow: 0 8px 20px rgba(31, 36, 33, 0.06);
 }
