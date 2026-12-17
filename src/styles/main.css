@@ -22,6 +22,30 @@ body {
     transition: background-color var(--transition), color var(--transition), border-color var(--transition);
 }
 
+.section {
+    padding-block: var(--section-gap);
+}
+
+.section-header {
+    max-width: 60ch;
+    margin-bottom: clamp(2.5rem, 5vw, 3.75rem);
+}
+
+.section-title {
+    font-family: var(--font-serif);
+    font-size: var(--fs-h2);
+    font-weight: 500;
+    line-height: 1.12;
+    color: var(--color-text-primary);
+    margin-bottom: 1rem;
+}
+
+.section-desc {
+    font-size: var(--fs-body);
+    color: var(--color-text-secondary);
+    line-height: 1.55;
+}
+
 /* === Header === */
 .header {
     position: sticky;
@@ -362,10 +386,212 @@ body {
     box-shadow: 0 8px 20px rgba(31, 36, 33, 0.06);
 }
 
+/* Dynasties */
+.dynasties {
+    background-color: var(--color-bg-secondary);
+    border-block: 1px solid var(--color-border-subtle);
+}
+
+.dynasties__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+}
+
+.dynasty-card {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    background-color: var(--color-bg-elevated);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+    transition: transform var(--transition), border-color var(--transition);
+}
+
+.dynasty-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--color-bamboo-gold);
+}
+
+.dynasty-card__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 1.15rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.dynasty-card__num {
+    font-family: var(--font-serif);
+    font-size: 1.65rem;
+    font-weight: 600;
+    color: var(--color-seal-red);
+    line-height: 1;
+}
+
+.dynasty-card__era {
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--color-text-muted);
+}
+
+.dynasty-card__title {
+    font-family: var(--font-serif);
+    font-size: var(--fs-h3);
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: 0.85rem;
+}
+
+.dynasty-card__text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+    margin-bottom: 1.75rem;
+}
+
+.dynasty-card__footer {
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px dashed var(--color-border-subtle);
+}
+
+.dynasty-card__tag {
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    color: var(--color-accent-primary);
+}
+
+/* Ceremonies */
+.ceremonies {
+    background-color: var(--color-bg-main);
+}
+
+.ceremonies__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.ceremony-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-bg-elevated);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+    transition: transform var(--transition), border-color var(--transition);
+}
+
+.ceremony-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--color-accent-border);
+}
+
+.ceremony-card__media {
+    position: relative;
+    overflow: hidden;
+}
+
+.ceremony-card__media img {
+    width: 100%;
+    aspect-ratio: 16 / 11;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.ceremony-card:hover .ceremony-card__media img {
+    transform: scale(1.04);
+}
+
+.ceremony-card__badge {
+    position: absolute;
+    left: 1rem;
+    bottom: 1rem;
+    padding: 0.35rem 0.75rem;
+    background-color: rgba(26, 32, 28, 0.85);
+    backdrop-filter: blur(6px);
+    color: var(--color-text-inverse);
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    border-radius: var(--radius-sm);
+}
+
+.ceremony-card__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.75rem;
+}
+
+.ceremony-card__title {
+    font-family: var(--font-serif);
+    font-size: var(--fs-h3);
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: 0.75rem;
+}
+
+.ceremony-card__desc {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+    margin-bottom: 1.75rem;
+}
+
+.ceremony-card__footer {
+    margin-top: auto;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--color-border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.ceremony-card__price {
+    display: flex;
+    flex-direction: column;
+}
+
+.ceremony-card__price-label {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+}
+
+.ceremony-card__price-value {
+    font-family: var(--font-serif);
+    font-size: 1.45rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    line-height: 1.1;
+}
+
+.ceremony-card__footer .btn {
+    padding: 0.65rem 1.2rem;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
 /* Media */
 @media (max-width: 1040px) {
     .header__status {
         display: none;
+    }
+}
+
+@media (max-width: 960px) {
+
+    .dynasties__grid,
+    .ceremonies__grid {
+        grid-template-columns: 1fr;
     }
 }
 
