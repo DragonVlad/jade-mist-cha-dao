@@ -96,54 +96,129 @@
           <span class="eyebrow">Evolution of the Leaf</span>
           <h2 class="section-title">Three Dynasties of Tea</h2>
           <p class="section-desc">
-            Over fifteen centuries, Chinese tea evolved from a boiled medicinal broth into a high meditative art.
+            Select an imperial era to trace how Chinese tea evolved from a fire-boiled elixir into a meditative daily
+            ritual.
           </p>
         </header>
 
-        <div class="dynasties__grid">
-          <article class="dynasty-card">
-            <div class="dynasty-card__top">
-              <span class="dynasty-card__num">I</span>
-              <span class="dynasty-card__era">618 – 907 AD</span>
+        <!-- Хронологическая панель переключателей -->
+        <div class="timeline-tabs" role="tablist" aria-label="Tea Dynasties">
+          <button type="button" class="timeline-tab is-active" role="tab" aria-selected="true" data-dynasty-tab="tang">
+            <span class="timeline-tab__num">I</span>
+            <div class="timeline-tab__info">
+              <span class="timeline-tab__era">618 – 907 AD</span>
+              <span class="timeline-tab__name">Tang Dynasty</span>
             </div>
-            <h3 class="dynasty-card__title">Tang Dynasty · Boiling</h3>
-            <p class="dynasty-card__text">
-              Steamed tea bricks were ground into powder and boiled in open cauldrons with spring water and a pinch of
-              salt,
-              codified by Master Lu Yu.
-            </p>
-            <div class="dynasty-card__footer">
-              <span class="dynasty-card__tag">Method: Fire Cauldron</span>
+          </button>
+
+          <button type="button" class="timeline-tab" role="tab" aria-selected="false" data-dynasty-tab="song">
+            <span class="timeline-tab__num">II</span>
+            <div class="timeline-tab__info">
+              <span class="timeline-tab__era">960 – 1279 AD</span>
+              <span class="timeline-tab__name">Song Dynasty</span>
+            </div>
+          </button>
+
+          <button type="button" class="timeline-tab" role="tab" aria-selected="false" data-dynasty-tab="ming">
+            <span class="timeline-tab__num">III</span>
+            <div class="timeline-tab__info">
+              <span class="timeline-tab__era">1368 – 1644 AD</span>
+              <span class="timeline-tab__name">Ming Dynasty</span>
+            </div>
+          </button>
+
+          <span class="timeline-tabs__indicator" aria-hidden="true"></span>
+        </div>
+
+        <!-- A single magazine spread spanning eras -->
+        <div class="timeline-panels">
+          <!-- Tab 1: Tan -->
+          <article class="dynasty-feature is-active" role="tabpanel" aria-hidden="false" data-dynasty-panel="tang">
+            <div class="dynasty-feature__media">
+              <img src="/src/assets/images/dynasty-tang.jpg"
+                alt="Pressed tea cakes and bricks from Tang Dynasty tradition" width="560" height="400" loading="lazy">
+              <span class="dynasty-feature__seal">唐代 · 饼茶</span>
+            </div>
+            <div class="dynasty-feature__content">
+              <span class="dynasty-feature__kicker">The Age of Pressed Cakes · Cha Jing (760 AD)</span>
+              <h3 class="dynasty-feature__title">Steamed Tea Bricks &amp; Spring Water</h3>
+              <p class="dynasty-feature__text">
+                During the Tang Dynasty, fresh leaves were steamed, pounded, and compressed into dense cakes and bricks
+                for
+                travel along the Silk Road. Tea masters broke off pieces, ground them into powder, and simmered them in
+                spring
+                water according to Master Lu Yu’s canon.
+              </p>
+              <dl class="dynasty-feature__meta">
+                <div>
+                  <dt>Key Treatise</dt>
+                  <dd>The Classic of Tea by Lu Yu</dd>
+                </div>
+                <div>
+                  <dt>Signature Form</dt>
+                  <dd>Pressed Tea Cakes (Bing Cha)</dd>
+                </div>
+              </dl>
             </div>
           </article>
 
-          <article class="dynasty-card">
-            <div class="dynasty-card__top">
-              <span class="dynasty-card__num">II</span>
-              <span class="dynasty-card__era">960 – 1279 AD</span>
+          <!-- Tab 2: Sun -->
+          <article class="dynasty-feature" role="tabpanel" aria-hidden="true" data-dynasty-panel="song">
+            <div class="dynasty-feature__media">
+              <img src="/src/assets/images/dynasty-song.jpg" alt="Song Dynasty glazed porcelain tea bowls and cups"
+                width="560" height="400" loading="lazy">
+              <span class="dynasty-feature__seal">宋代 · 瓷器</span>
             </div>
-            <h3 class="dynasty-card__title">Song Dynasty · Whisking</h3>
-            <p class="dynasty-card__text">
-              Emperor Huizong elevated tea into court aesthetics: fine green powder was whisked with a bamboo brush into
-              jade-white foam inside dark Jianzhan bowls.
-            </p>
-            <div class="dynasty-card__footer">
-              <span class="dynasty-card__tag">Method: Dian Cha Whisk</span>
+            <div class="dynasty-feature__content">
+              <span class="dynasty-feature__kicker">Imperial Aesthetics · Song Kilns</span>
+              <h3 class="dynasty-feature__title">Porcelain Grace &amp; Court Tea Culture</h3>
+              <p class="dynasty-feature__text">
+                Emperor Huizong elevated tea into refined court art where the vessel became as sacred as the leaf.
+                Artisans
+                perfected jade-toned celadon and crackled porcelain bowls designed to showcase the luminous color,
+                clarity, and
+                silkiness of the brew.
+              </p>
+              <dl class="dynasty-feature__meta">
+                <div>
+                  <dt>Key Treatise</dt>
+                  <dd>Treatise on Tea (Da Guan Cha Lun)</dd>
+                </div>
+                <div>
+                  <dt>Signature Craft</dt>
+                  <dd>Glazed Porcelain &amp; Celadon Bowls</dd>
+                </div>
+              </dl>
             </div>
           </article>
 
-          <article class="dynasty-card">
-            <div class="dynasty-card__top">
-              <span class="dynasty-card__num">III</span>
-              <span class="dynasty-card__era">1368 – 1644 AD</span>
+          <!-- Tab 3: Min -->
+          <article class="dynasty-feature" role="tabpanel" aria-hidden="true" data-dynasty-panel="ming">
+            <div class="dynasty-feature__media">
+              <img src="/src/assets/images/dynasty-ming.jpg" alt="Ming Dynasty Yixing clay teapot on wooden table"
+                width="560" height="400" loading="lazy">
+              <span class="dynasty-feature__seal">明代 · 紫砂</span>
             </div>
-            <h3 class="dynasty-card__title">Ming Dynasty · Infusing</h3>
-            <p class="dynasty-card__text">
-              Pressed cakes gave way to whole loose leaves steeped in purple Yixing clay teapots — giving birth to the
-              mindful Gongfu Cha ritual practiced today.
-            </p>
-            <div class="dynasty-card__footer">
-              <span class="dynasty-card__tag">Method: Gongfu Infusion</span>
+            <div class="dynasty-feature__content">
+              <span class="dynasty-feature__kicker">Return to Simplicity · Loose Leaf</span>
+              <h3 class="dynasty-feature__title">Whole-Leaf Infusions in Yixing Clay</h3>
+              <p class="dynasty-feature__text">
+                Emperor Hongwu abolished tribute tea cakes to ease the burden on farmers, sparking a revolution in tea
+                craft.
+                Artisans began pan-firing whole loose leaves and steeping them in small purple clay teapots from Yixing
+                — giving
+                birth to the Gongfu Cha ritual practiced today.
+              </p>
+              <dl class="dynasty-feature__meta">
+                <div>
+                  <dt>Key Innovation</dt>
+                  <dd>Pan-Fired Loose Whole Leaves</dd>
+                </div>
+                <div>
+                  <dt>Signature Vessel</dt>
+                  <dd>Yixing Zisha Purple Clay Teapot</dd>
+                </div>
+              </dl>
             </div>
           </article>
         </div>
@@ -154,10 +229,11 @@
     <section class="ceremonies section" id="ceremonies">
       <div class="container">
         <header class="section-header">
-          <span class="eyebrow">Guided Sessions</span>
-          <h2 class="section-title">Sacred Ceremonies</h2>
+          <span class="eyebrow">Living Traditions</span>
+          <h2 class="section-title">Chinese Tea Ceremonies</h2>
           <p class="section-desc">
-            Intimate tea gatherings led by our masters in quiet, unhurried silence. Up to 4 guests per table.
+            Three classical ways of awakening the leaf — each rooted in Taoist harmony, reverence for water, and quiet
+            presence.
           </p>
         </header>
 
@@ -166,23 +242,30 @@
             <div class="ceremony-card__media">
               <img src="/src/assets/images/ceremony-gongfu.avif" alt="Classic Gongfu Cha tea ceremony" width="480"
                 height="340" loading="lazy">
-              <span class="ceremony-card__badge">90 min · Yixing Clay</span>
+              <span class="ceremony-card__badge">Fujian &amp; Guangdong</span>
             </div>
             <div class="ceremony-card__body">
+              <span class="ceremony-card__subtitle">Mindful Multi-Infusion</span>
               <h3 class="ceremony-card__title">Classic Gongfu Cha</h3>
               <p class="ceremony-card__desc">
-                Multiple short infusions of high-mountain Wuyi oolong or aged raw Puer, revealing seven distinct layers
-                of
-                aroma and Cha Qi energy.
+                Short, attentive infusions in a purple Yixing clay teapot or porcelain gaiwan, unfolding seven subtle
+                layers
+                of aroma and <em>Cha Qi</em> energy.
               </p>
-              <div class="ceremony-card__footer">
-                <div class="ceremony-card__price">
-                  <span class="ceremony-card__price-label">Per session</span>
-                  <span class="ceremony-card__price-value">85 BYN</span>
+              <dl class="ceremony-card__specs">
+                <div>
+                  <dt>Vessel</dt>
+                  <dd>Yixing Zisha Clay</dd>
                 </div>
-                <button type="button" class="btn btn--primary" data-modal-open="booking"
+                <div>
+                  <dt>Water</dt>
+                  <dd>90–95 °C</dd>
+                </div>
+              </dl>
+              <div class="ceremony-card__footer">
+                <button type="button" class="btn btn--ghost" data-modal-open="booking"
                   data-ceremony="Classic Gongfu Cha">
-                  Reserve Table
+                  Explore Ritual
                 </button>
               </div>
             </div>
@@ -192,23 +275,30 @@
             <div class="ceremony-card__media">
               <img src="/src/assets/images/ceremony-diancha.jpg" alt="Song Dynasty Dian Cha whisking ritual" width="480"
                 height="340" loading="lazy">
-              <span class="ceremony-card__badge">60 min · Jianzhan Bowl</span>
+              <span class="ceremony-card__badge">Imperial Song Court</span>
             </div>
             <div class="ceremony-card__body">
+              <span class="ceremony-card__subtitle">Art of Whisked Tea</span>
               <h3 class="ceremony-card__title">Song Dynasty Dian Cha</h3>
               <p class="ceremony-card__desc">
-                Experience the imperial art of whisking stone-ground green tea into silky micro-foam using a split
-                bamboo
-                chasen and hot spring water.
+                Stone-ground green tea whisked with a split bamboo brush inside a dark glazed Jianzhan bowl until a
+                silky,
+                luminous jade foam crowns the surface.
               </p>
-              <div class="ceremony-card__footer">
-                <div class="ceremony-card__price">
-                  <span class="ceremony-card__price-label">Per session</span>
-                  <span class="ceremony-card__price-value">75 BYN</span>
+              <dl class="ceremony-card__specs">
+                <div>
+                  <dt>Vessel</dt>
+                  <dd>Jianzhan Bowl</dd>
                 </div>
-                <button type="button" class="btn btn--primary" data-modal-open="booking"
+                <div>
+                  <dt>Water</dt>
+                  <dd>75–80 °C</dd>
+                </div>
+              </dl>
+              <div class="ceremony-card__footer">
+                <button type="button" class="btn btn--ghost" data-modal-open="booking"
                   data-ceremony="Song Dynasty Dian Cha">
-                  Reserve Table
+                  Explore Ritual
                 </button>
               </div>
             </div>
@@ -218,22 +308,30 @@
             <div class="ceremony-card__media">
               <img src="/src/assets/images/ceremony-luyu.avif" alt="Lu Yu fire-boiled tea ceremony" width="480"
                 height="340" loading="lazy">
-              <span class="ceremony-card__badge">110 min · Live Flame</span>
+              <span class="ceremony-card__badge">Tang Dynasty Canon</span>
             </div>
             <div class="ceremony-card__body">
+              <span class="ceremony-card__subtitle">Three Boils of Water</span>
               <h3 class="ceremony-card__title">Lu Yu Fire-Boiled Ritual</h3>
               <p class="ceremony-card__desc">
-                Aged white tea or old-tree Shu Puer simmered over open flame in a heatproof glass kettle, watching the
-                leaves dance in boiling water.
+                Aged white tea or old-tree Puer simmered gently over live flame, observing the classical stages of
+                boiling
+                from “fish eyes” to “raging torrents”.
               </p>
-              <div class="ceremony-card__footer">
-                <div class="ceremony-card__price">
-                  <span class="ceremony-card__price-label">Per session</span>
-                  <span class="ceremony-card__price-value">95 BYN</span>
+              <dl class="ceremony-card__specs">
+                <div>
+                  <dt>Vessel</dt>
+                  <dd>Fire Kettle</dd>
                 </div>
-                <button type="button" class="btn btn--primary" data-modal-open="booking"
+                <div>
+                  <dt>Water</dt>
+                  <dd>98–100 °C</dd>
+                </div>
+              </dl>
+              <div class="ceremony-card__footer">
+                <button type="button" class="btn btn--ghost" data-modal-open="booking"
                   data-ceremony="Lu Yu Fire-Boiled Ritual">
-                  Reserve Table
+                  Explore Ritual
                 </button>
               </div>
             </div>

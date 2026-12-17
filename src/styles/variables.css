@@ -41,7 +41,7 @@
     /* Layout & Motion */
     --container-width: 1240px;
     --container-padding: clamp(1rem, 3vw, 2.5rem);
-    --section-gap: clamp(4rem, 8vw, 7.5rem);
+    --section-gap: clamp(1.75rem, 3vw, 2.5rem);
     --radius-sm: 4px;
     --radius-md: 8px;
     --transition: 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
