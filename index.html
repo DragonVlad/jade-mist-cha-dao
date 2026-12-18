@@ -339,6 +339,272 @@
         </div>
       </div>
     </section>
+
+    <!-- Tea atlas (six teas) -->
+    <section class="atlas section" id="tea-atlas">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Botanical Alchemy</span>
+          <h2 class="section-title">Six Great Tea Families</h2>
+          <p class="section-desc">
+            Every true Chinese tea begins with a single leaf — <em>Camellia sinensis</em>. Move along the oxidation
+            spectrum
+            to watch how heat and time transform the liquor.
+          </p>
+        </header>
+
+        <!-- Интерактивная шкала окисления (0% -> 100%) -->
+        <div class="spectrum-bar" role="tablist" aria-label="Oxidation Spectrum">
+          <div class="spectrum-bar__track" aria-hidden="true">
+            <span class="spectrum-bar__fill" data-spectrum-fill style="width: 4%;"></span>
+          </div>
+
+          <button type="button" class="spectrum-node is-active" role="tab" aria-selected="true" data-tea-tab="green"
+            data-progress="4" data-liquor="#C9D8B6">
+            <span class="spectrum-node__dot" translate="no">绿</span>
+            <span class="spectrum-node__name">Green</span>
+            <span class="spectrum-node__pct">0–5%</span>
+          </button>
+
+          <button type="button" class="spectrum-node" role="tab" aria-selected="false" data-tea-tab="white"
+            data-progress="22" data-liquor="#E7DFC6">
+            <span class="spectrum-node__dot" translate="no">白</span>
+            <span class="spectrum-node__name">White</span>
+            <span class="spectrum-node__pct">5–10%</span>
+          </button>
+
+          <button type="button" class="spectrum-node" role="tab" aria-selected="false" data-tea-tab="yellow"
+            data-progress="40" data-liquor="#DFC57B">
+            <span class="spectrum-node__dot" translate="no">黄</span>
+            <span class="spectrum-node__name">Yellow</span>
+            <span class="spectrum-node__pct">10–15%</span>
+          </button>
+
+          <button type="button" class="spectrum-node" role="tab" aria-selected="false" data-tea-tab="oolong"
+            data-progress="60" data-liquor="#C88B44">
+            <span class="spectrum-node__dot" translate="no">乌</span>
+            <span class="spectrum-node__name">Oolong</span>
+            <span class="spectrum-node__pct">20–70%</span>
+          </button>
+
+          <button type="button" class="spectrum-node" role="tab" aria-selected="false" data-tea-tab="red"
+            data-progress="80" data-liquor="#963628">
+            <span class="spectrum-node__dot" translate="no">红</span>
+            <span class="spectrum-node__name">Red</span>
+            <span class="spectrum-node__pct">80–95%</span>
+          </button>
+
+          <button type="button" class="spectrum-node" role="tab" aria-selected="false" data-tea-tab="dark"
+            data-progress="100" data-liquor="#332018">
+            <span class="spectrum-node__dot" translate="no">黑</span>
+            <span class="spectrum-node__name">Dark &amp; Puer</span>
+            <span class="spectrum-node__pct">100% Aged</span>
+          </button>
+        </div>
+
+        <!-- Двухколоночный дегустационный стол -->
+        <div class="atlas-stage">
+          <!-- Левая часть: Досье чая (цикл WP) -->
+          <div class="atlas-stage__panels">
+            <!-- 1. Green -->
+            <article class="tea-entry is-active" role="tabpanel" aria-hidden="false" data-tea-panel="green">
+              <div class="tea-entry__head">
+                <span class="tea-entry__origin">Zhejiang &amp; Jiangsu · Pan-Fired</span>
+                <h3 class="tea-entry__title">Green Tea · <em translate="no">Lü Cha</em></h3>
+              </div>
+              <p class="tea-entry__desc">
+                Freshly plucked buds are immediately fired in hot iron woks to halt oxidation, locking in spring
+                chlorophyll, amino acids, and crisp vegetal sweetness.
+              </p>
+              <dl class="tea-entry__specs">
+                <div>
+                  <dt>Iconic Cultivar</dt>
+                  <dd>West Lake Longjing (Dragon Well)</dd>
+                </div>
+                <div>
+                  <dt>Aroma &amp; Taste</dt>
+                  <dd>Toasted chestnut, bamboo shoot, sweet grass</dd>
+                </div>
+                <div>
+                  <dt>Water Temp</dt>
+                  <dd>75 – 80 °C</dd>
+                </div>
+                <div>
+                  <dt>Infusions</dt>
+                  <dd>4 – 5 steepings</dd>
+                </div>
+              </dl>
+            </article>
+
+            <!-- 2. White -->
+            <article class="tea-entry" role="tabpanel" aria-hidden="true" data-tea-panel="white">
+              <div class="tea-entry__head">
+                <span class="tea-entry__origin">Fuding &amp; Zhenghe, Fujian · Sun-Withered</span>
+                <h3 class="tea-entry__title">White Tea · <em translate="no">Bai Cha</em></h3>
+              </div>
+              <p class="tea-entry__desc">
+                The purest expression of the leaf: downy silver buds are withered solely in mountain sunlight and gentle
+                breeze without rolling or wok-firing.
+              </p>
+              <dl class="tea-entry__specs">
+                <div>
+                  <dt>Iconic Cultivar</dt>
+                  <dd>Bai Hao Yin Zhen (Silver Needle)</dd>
+                </div>
+                <div>
+                  <dt>Aroma &amp; Taste</dt>
+                  <dd>Wildflower honey, white peach, morning dew</dd>
+                </div>
+                <div>
+                  <dt>Water Temp</dt>
+                  <dd>80 – 85 °C</dd>
+                </div>
+                <div>
+                  <dt>Infusions</dt>
+                  <dd>6 – 8 steepings</dd>
+                </div>
+              </dl>
+            </article>
+
+            <!-- 3. Yellow -->
+            <article class="tea-entry" role="tabpanel" aria-hidden="true" data-tea-panel="yellow">
+              <div class="tea-entry__head">
+                <span class="tea-entry__origin">Junshan Island, Hunan · Sealed Yellowing</span>
+                <h3 class="tea-entry__title">Yellow Tea · <em translate="no">Huang Cha</em></h3>
+              </div>
+              <p class="tea-entry__desc">
+                Once reserved exclusively for imperial tribute. Warm leaves undergo slow, cloth-wrapped yellowing
+                (<em>Men
+                  Huang</em>), softening grassy edges into silky nectar.
+              </p>
+              <dl class="tea-entry__specs">
+                <div>
+                  <dt>Iconic Cultivar</dt>
+                  <dd>Junshan Yin Zhen &amp; Mengding Huangya</dd>
+                </div>
+                <div>
+                  <dt>Aroma &amp; Taste</dt>
+                  <dd>Sweet corn, orchid blossom, velvety melon</dd>
+                </div>
+                <div>
+                  <dt>Water Temp</dt>
+                  <dd>80 – 85 °C</dd>
+                </div>
+                <div>
+                  <dt>Infusions</dt>
+                  <dd>5 – 6 steepings</dd>
+                </div>
+              </dl>
+            </article>
+
+            <!-- 4. Oolong -->
+            <article class="tea-entry" role="tabpanel" aria-hidden="true" data-tea-panel="oolong">
+              <div class="tea-entry__head">
+                <span class="tea-entry__origin">Wuyi Cliffs &amp; Anxi · Semi-Oxidized</span>
+                <h3 class="tea-entry__title">Oolong Tea · <em translate="no">Qing Cha</em></h3>
+              </div>
+              <p class="tea-entry__desc">
+                The pinnacle of Chinese tea alchemy. Leaves are bruised in bamboo baskets to oxidize only their edges,
+                then
+                charcoal-roasted to unlock deep mineral complexity.
+              </p>
+              <dl class="tea-entry__specs">
+                <div>
+                  <dt>Iconic Cultivar</dt>
+                  <dd>Da Hong Pao &amp; Tie Guan Yin</dd>
+                </div>
+                <div>
+                  <dt>Aroma &amp; Taste</dt>
+                  <dd>Roasted cacao, wet cliff stone, wild orchid</dd>
+                </div>
+                <div>
+                  <dt>Water Temp</dt>
+                  <dd>92 – 98 °C</dd>
+                </div>
+                <div>
+                  <dt>Infusions</dt>
+                  <dd>8 – 10 steepings</dd>
+                </div>
+              </dl>
+            </article>
+
+            <!-- 5. Red -->
+            <article class="tea-entry" role="tabpanel" aria-hidden="true" data-tea-panel="red">
+              <div class="tea-entry__head">
+                <span class="tea-entry__origin">Tongmuguan &amp; Yunnan · Fully Oxidized</span>
+                <h3 class="tea-entry__title">Red Tea · <em translate="no">Hong Cha</em></h3>
+              </div>
+              <p class="tea-entry__desc">
+                Named “Red Tea” in China for its glowing crimson-amber infusion. Rolled to release natural enzymes and
+                oxidized completely for rich, warming sweetness.
+              </p>
+              <dl class="tea-entry__specs">
+                <div>
+                  <dt>Iconic Cultivar</dt>
+                  <dd>Lapsang Souchong &amp; Dian Hong Golden Tips</dd>
+                </div>
+                <div>
+                  <dt>Aroma &amp; Taste</dt>
+                  <dd>Dried longan fruit, dark cocoa, pine honey</dd>
+                </div>
+                <div>
+                  <dt>Water Temp</dt>
+                  <dd>90 – 95 °C</dd>
+                </div>
+                <div>
+                  <dt>Infusions</dt>
+                  <dd>7 – 9 steepings</dd>
+                </div>
+              </dl>
+            </article>
+
+            <!-- 6. Dark / Puer -->
+            <article class="tea-entry" role="tabpanel" aria-hidden="true" data-tea-panel="dark">
+              <div class="tea-entry__head">
+                <span class="tea-entry__origin">Xishuangbanna, Yunnan · Post-Fermented</span>
+                <h3 class="tea-entry__title">Dark &amp; Puer · <em translate="no">Hei Cha</em></h3>
+              </div>
+              <p class="tea-entry__desc">
+                Harvested from ancient broad-leaf trees and compressed into cakes that mature over decades. Deep,
+                grounding, and
+                earthy — renowned for its calming <em>Cha Qi</em>.
+              </p>
+              <dl class="tea-entry__specs">
+                <div>
+                  <dt>Iconic Cultivar</dt>
+                  <dd>Aged Sheng &amp; Palace Shu Puer</dd>
+                </div>
+                <div>
+                  <dt>Aroma &amp; Taste</dt>
+                  <dd>Autumn forest floor, camphor, dark jujube</dd>
+                </div>
+                <div>
+                  <dt>Water Temp</dt>
+                  <dd>98 – 100 °C</dd>
+                </div>
+                <div>
+                  <dt>Infusions</dt>
+                  <dd>10 – 15 steepings</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+
+          <!-- Правая часть: Живая фарфоровая пиала (вид сверху) -->
+          <div class="atlas-stage__bowl-wrap">
+            <div class="tea-bowl" aria-hidden="true">
+              <div class="tea-bowl__rim">
+                <div class="tea-bowl__liquor" data-bowl-liquor style="--liquor-color: #C9D8B6;">
+                  <span class="tea-bowl__glint"></span>
+                </div>
+              </div>
+            </div>
+            <span class="tea-bowl__caption">Infusion Liquor Color · 茶汤</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <script type="module" src="/src/main.js"></script>

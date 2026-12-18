@@ -31,3 +31,39 @@ document.addEventListener('DOMContentLoaded', () => {
     tab.addEventListener('click', () => activateDynasty(index));
   });
 });
+
+
+  const teaTabs = Array.from(document.querySelectorAll('[data-tea-tab]'));
+  const teaPanels = Array.from(document.querySelectorAll('[data-tea-panel]'));
+  const spectrumFill = document.querySelector('[data-spectrum-fill]');
+  const bowlLiquor = document.querySelector('[data-bowl-liquor]');
+
+  if (teaTabs.length && teaPanels.length) {
+    teaTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const targetTea = tab.dataset.teaTab;
+        const progress = tab.dataset.progress || '0';
+        const liquorColor = tab.dataset.liquor || '#C9D8B6';
+
+        if (spectrumFill) {
+          spectrumFill.style.width = `${progress}%`;
+        }
+
+        if (bowlLiquor) {
+          bowlLiquor.style.setProperty('--liquor-color', liquorColor);
+        }
+
+        teaTabs.forEach((btn) => {
+          const isCurrent = btn === tab;
+          btn.classList.toggle('is-active', isCurrent);
+          btn.setAttribute('aria-selected', String(isCurrent));
+        });
+
+        teaPanels.forEach((panel) => {
+          const isMatch = panel.dataset.teaPanel === targetTea;
+          panel.classList.toggle('is-active', isMatch);
+          panel.setAttribute('aria-hidden', String(!isMatch));
+        });
+      });
+    });
+  }
