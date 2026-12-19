@@ -3,21 +3,23 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg?v=2">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Explore 4,500 years of Chinese tea culture: imperial dynasties, traditional ceremonies, the six great tea families, and the quiet architecture of Cha Dao">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:opsz,wght@14..32,100..900&display=swap"
     rel="stylesheet">
-  <title>jade-mist-cha-dao</title>
+  <title>Jade Mist · Cha Dao - The Art &amp; Heritage of Chinese Tea</title>
 </head>
 
 <body>
   <header class="header">
     <div class="container header__inner">
       <a href="#" class="logo" aria-label="Jade Mist — Cha Dao">
-        <svg class="logo__mark" width="42" height="42" viewBox="0 0 40 40" fill="none" xmlns="http://w3.org"
+        <svg class="logo__mark" width="42" height="42" viewBox="0 0 40 40" fill="none" xmlns="http://w3.org/2000/svg"
           aria-hidden="true">
           <rect width="40" height="40" rx="5" fill="#9E3B33" />
           <rect x="3.5" y="3.5" width="33" height="33" rx="3" stroke="#F5F2EB" stroke-opacity="0.4" stroke-width="1" />
@@ -47,12 +49,13 @@
       <div class="header__actions">
         <span class="header__status">
           <span class="header__dot" aria-hidden="true"></span>
-          Tea House · 11:00–22:00
+          <span translate="no">Winter Lineage · 冬藏</span>
         </span>
-        <button type="button" class="btn btn--outline" data-modal-open="booking">
-          Book a Session
+        <button type="button" class="btn btn--outline" data-modal-open="etiquette">
+          Tea Etiquette
         </button>
       </div>
+
     </div>
   </header>
 
@@ -101,13 +104,13 @@
           </p>
         </header>
 
-        <!-- Хронологическая панель переключателей -->
+        <!-- Chronological switch panel -->
         <div class="timeline-tabs" role="tablist" aria-label="Tea Dynasties">
           <button type="button" class="timeline-tab is-active" role="tab" aria-selected="true" data-dynasty-tab="tang">
             <span class="timeline-tab__num">I</span>
             <div class="timeline-tab__info">
               <span class="timeline-tab__era">618 – 907 AD</span>
-              <span class="timeline-tab__name">Tang Dynasty</span>
+              <span class="timeline-tab__name"><span translate="no">Tang</span> Dynasty</span>
             </div>
           </button>
 
@@ -115,7 +118,7 @@
             <span class="timeline-tab__num">II</span>
             <div class="timeline-tab__info">
               <span class="timeline-tab__era">960 – 1279 AD</span>
-              <span class="timeline-tab__name">Song Dynasty</span>
+              <span class="timeline-tab__name"><span translate="no">Song</span> Dynasty</span>
             </div>
           </button>
 
@@ -123,7 +126,7 @@
             <span class="timeline-tab__num">III</span>
             <div class="timeline-tab__info">
               <span class="timeline-tab__era">1368 – 1644 AD</span>
-              <span class="timeline-tab__name">Ming Dynasty</span>
+              <span class="timeline-tab__name"><span translate="no">Ming</span> Dynasty</span>
             </div>
           </button>
 
@@ -132,7 +135,7 @@
 
         <!-- A single magazine spread spanning eras -->
         <div class="timeline-panels">
-          <!-- Tab 1: Tan -->
+          <!-- Tab 1: Tang -->
           <article class="dynasty-feature is-active" role="tabpanel" aria-hidden="false" data-dynasty-panel="tang">
             <div class="dynasty-feature__media">
               <img src="/src/assets/images/dynasty-tang.jpg"
@@ -162,7 +165,7 @@
             </div>
           </article>
 
-          <!-- Tab 2: Sun -->
+          <!-- Tab 2: Song -->
           <article class="dynasty-feature" role="tabpanel" aria-hidden="true" data-dynasty-panel="song">
             <div class="dynasty-feature__media">
               <img src="/src/assets/images/dynasty-song.jpg" alt="Song Dynasty glazed porcelain tea bowls and cups"
@@ -192,7 +195,7 @@
             </div>
           </article>
 
-          <!-- Tab 3: Min -->
+          <!-- Tab 3: Ming -->
           <article class="dynasty-feature" role="tabpanel" aria-hidden="true" data-dynasty-panel="ming">
             <div class="dynasty-feature__media">
               <img src="/src/assets/images/dynasty-ming.jpg" alt="Ming Dynasty Yixing clay teapot on wooden table"
@@ -263,10 +266,7 @@
                 </div>
               </dl>
               <div class="ceremony-card__footer">
-                <button type="button" class="btn btn--ghost" data-modal-open="booking"
-                  data-ceremony="Classic Gongfu Cha">
-                  Explore Ritual
-                </button>
+                <a href="#tea-atlas" class="btn btn--ghost">Explore Tea Pairings</a>
               </div>
             </div>
           </article>
@@ -296,10 +296,7 @@
                 </div>
               </dl>
               <div class="ceremony-card__footer">
-                <button type="button" class="btn btn--ghost" data-modal-open="booking"
-                  data-ceremony="Song Dynasty Dian Cha">
-                  Explore Ritual
-                </button>
+                <a href="#tea-atlas" class="btn btn--ghost">Explore Tea Pairings</a>
               </div>
             </div>
           </article>
@@ -329,10 +326,7 @@
                 </div>
               </dl>
               <div class="ceremony-card__footer">
-                <button type="button" class="btn btn--ghost" data-modal-open="booking"
-                  data-ceremony="Lu Yu Fire-Boiled Ritual">
-                  Explore Ritual
-                </button>
+                <a href="#tea-atlas" class="btn btn--ghost">Explore Tea Pairings</a>
               </div>
             </div>
           </article>
@@ -353,58 +347,58 @@
           </p>
         </header>
 
-        <!-- Интерактивная шкала окисления (0% -> 100%) -->
+        <!-- Interactive oxidation scale (0% -> 100%) -->
         <div class="spectrum-bar" role="tablist" aria-label="Oxidation Spectrum">
           <div class="spectrum-bar__track" aria-hidden="true">
             <span class="spectrum-bar__fill" data-spectrum-fill style="width: 4%;"></span>
           </div>
 
           <button type="button" class="spectrum-node is-active" role="tab" aria-selected="true" data-tea-tab="green"
-            data-progress="4" data-liquor="#C9D8B6">
+            data-progress="4" data-floral="90" data-sweet="65" data-roast="15" data-body="35">
             <span class="spectrum-node__dot" translate="no">绿</span>
             <span class="spectrum-node__name">Green</span>
             <span class="spectrum-node__pct">0–5%</span>
           </button>
 
           <button type="button" class="spectrum-node" role="tab" aria-selected="false" data-tea-tab="white"
-            data-progress="22" data-liquor="#E7DFC6">
+            data-progress="22" data-floral="85" data-sweet="85" data-roast="10" data-body="40">
             <span class="spectrum-node__dot" translate="no">白</span>
             <span class="spectrum-node__name">White</span>
             <span class="spectrum-node__pct">5–10%</span>
           </button>
 
           <button type="button" class="spectrum-node" role="tab" aria-selected="false" data-tea-tab="yellow"
-            data-progress="40" data-liquor="#DFC57B">
+            data-progress="40" data-floral="75" data-sweet="90" data-roast="20" data-body="50">
             <span class="spectrum-node__dot" translate="no">黄</span>
             <span class="spectrum-node__name">Yellow</span>
             <span class="spectrum-node__pct">10–15%</span>
           </button>
 
           <button type="button" class="spectrum-node" role="tab" aria-selected="false" data-tea-tab="oolong"
-            data-progress="60" data-liquor="#C88B44">
+            data-progress="60" data-floral="80" data-sweet="70" data-roast="75" data-body="75">
             <span class="spectrum-node__dot" translate="no">乌</span>
             <span class="spectrum-node__name">Oolong</span>
             <span class="spectrum-node__pct">20–70%</span>
           </button>
 
           <button type="button" class="spectrum-node" role="tab" aria-selected="false" data-tea-tab="red"
-            data-progress="80" data-liquor="#963628">
+            data-progress="80" data-floral="45" data-sweet="95" data-roast="60" data-body="85">
             <span class="spectrum-node__dot" translate="no">红</span>
             <span class="spectrum-node__name">Red</span>
             <span class="spectrum-node__pct">80–95%</span>
           </button>
 
           <button type="button" class="spectrum-node" role="tab" aria-selected="false" data-tea-tab="dark"
-            data-progress="100" data-liquor="#332018">
+            data-progress="100" data-floral="20" data-sweet="60" data-roast="85" data-body="100">
             <span class="spectrum-node__dot" translate="no">黑</span>
             <span class="spectrum-node__name">Dark &amp; Puer</span>
             <span class="spectrum-node__pct">100% Aged</span>
           </button>
         </div>
 
-        <!-- Двухколоночный дегустационный стол -->
+        <!-- Two-column tasting table -->
         <div class="atlas-stage">
-          <!-- Левая часть: Досье чая (цикл WP) -->
+          <!-- Left side: Tea dossier -->
           <div class="atlas-stage__panels">
             <!-- 1. Green -->
             <article class="tea-entry is-active" role="tabpanel" aria-hidden="false" data-tea-panel="green">
@@ -590,22 +584,225 @@
             </article>
           </div>
 
-          <!-- Правая часть: Живая фарфоровая пиала (вид сверху) -->
-          <div class="atlas-stage__bowl-wrap">
-            <div class="tea-bowl" aria-hidden="true">
-              <div class="tea-bowl__rim">
-                <div class="tea-bowl__liquor" data-bowl-liquor style="--liquor-color: #C9D8B6;">
-                  <span class="tea-bowl__glint"></span>
+          <!-- Right-hand side: Tasting flavor profile -->
+          <aside class="sensory-card" aria-label="Sensory Tasting Profile">
+            <div class="sensory-card__head">
+              <span class="sensory-card__kicker">Sensory Profile</span>
+              <span class="sensory-card__kanji" translate="no">品茗 · 韵味</span>
+            </div>
+
+            <div class="sensory-bars">
+              <div class="sensory-row">
+                <div class="sensory-row__labels">
+                  <span>Floral &amp; Freshness</span>
+                  <strong data-val-floral>90%</strong>
+                </div>
+                <div class="sensory-row__track">
+                  <span class="sensory-row__fill" data-bar-floral style="width: 90%;"></span>
+                </div>
+              </div>
+
+              <div class="sensory-row">
+                <div class="sensory-row__labels">
+                  <span>Nectar &amp; Sweetness</span>
+                  <strong data-val-sweet>65%</strong>
+                </div>
+                <div class="sensory-row__track">
+                  <span class="sensory-row__fill" data-bar-sweet style="width: 65%;"></span>
+                </div>
+              </div>
+
+              <div class="sensory-row">
+                <div class="sensory-row__labels">
+                  <span>Roast &amp; Mineral</span>
+                  <strong data-val-roast>15%</strong>
+                </div>
+                <div class="sensory-row__track">
+                  <span class="sensory-row__fill" data-bar-roast style="width: 15%;"></span>
+                </div>
+              </div>
+
+              <div class="sensory-row">
+                <div class="sensory-row__labels">
+                  <span>Body &amp; Cha Qi</span>
+                  <strong data-val-body>35%</strong>
+                </div>
+                <div class="sensory-row__track">
+                  <span class="sensory-row__fill" data-bar-body style="width: 35%;"></span>
                 </div>
               </div>
             </div>
-            <span class="tea-bowl__caption">Infusion Liquor Color · 茶汤</span>
+          </aside>
+        </div>
+      </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- Space -->
+    <section class="space section" id="space">
+      <div class="container">
+        <div class="space__grid">
+          <!-- Left column: Tea pavilion space -->
+          <div class="space__visual">
+            <figure class="space__frame">
+              <img src="/src/assets/images/space-room.jpg" alt="Traditional wooden tea pavilion with natural daylight"
+                width="600" height="460" loading="lazy">
+            </figure>
+            <div class="space__plaque">
+              <span class="space__plaque-kanji" translate="no">和敬清寂</span>
+              <div>
+                <strong>Harmony · Respect · Purity · Tranquility</strong>
+                <span>Four classical pillars of the scholar’s tea room</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right column: The Philosophy of Space by Cha Shi -->
+          <div class="space__content">
+            <header class="section-header">
+              <span class="eyebrow">The Tea Pavilion · 茶室</span>
+              <h2 class="section-title">Architecture of Quiet Contemplation</h2>
+              <p class="section-desc">
+                In classical Chinese scholar culture, the tea room (<em>Cha Shi</em>) was built as a sanctuary apart
+                from
+                worldly noise — a bridge between human craft and mountain nature.
+              </p>
+            </header>
+
+            <ul class="space__pillars">
+              <li class="space-pillar">
+                <span class="space-pillar__num">01</span>
+                <div>
+                  <h3 class="space-pillar__title">Listening to the Kettle · 松风</h3>
+                  <p class="space-pillar__text">
+                    Silence is the foundation of the gathering. Guests listen to water approaching a boil — a sound
+                    poets
+                    revered as “wind passing through mountain pines.”
+                  </p>
+                </div>
+              </li>
+
+              <li class="space-pillar">
+                <span class="space-pillar__num">02</span>
+                <div>
+                  <h3 class="space-pillar__title">Living Spring Water · 山泉</h3>
+                  <p class="space-pillar__text">
+                    As Master Lu Yu wrote in <em>Cha Jing</em>, water is the mother of tea. Mountain spring water, soft
+                    and
+                    oxygen-rich, awakens the hidden character of old leaves.
+                  </p>
+                </div>
+              </li>
+
+              <li class="space-pillar">
+                <span class="space-pillar__num">03</span>
+                <div>
+                  <h3 class="space-pillar__title">Scholar’s Aesthetic · 雅集</h3>
+                  <p class="space-pillar__text">
+                    Unvarnished wood, a single hanging calligraphy scroll, and raw stoneware create an unhurried setting
+                    where every gesture becomes mindful art.
+                  </p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="space__visit">
+              <div class="space__visit-info">
+                <span class="space__visit-label">Unspoken Etiquette · 茶礼</span>
+                <p class="space__visit-detail">The finger-tap bow (Kou Shou) and the seven-tenths pour</p>
+              </div>
+              <button type="button" class="btn btn--primary" data-modal-open="etiquette">
+                Read Etiquette
+              </button>
+            </div>
           </div>
         </div>
       </div>
     </section>
-
   </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo" translate="no">
+            <span class="footer__logo-main">JADE MIST</span>
+            <span class="footer__logo-sub">Cha Dao · 茶道</span>
+          </a>
+          <p class="footer__tagline">
+            A cultural anthology dedicated to the lineage, aesthetics, and quiet philosophy of Chinese tea art.
+          </p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <div class="footer__col">
+            <h4 class="footer__heading">Chapters</h4>
+            <ul>
+              <li><a href="#dynasties">Three Dynasties</a></li>
+              <li><a href="#ceremonies">Tea Ceremonies</a></li>
+              <li><a href="#tea-atlas">Six Tea Families</a></li>
+              <li><a href="#space">The Tea Pavilion</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__heading">Classical Texts</h4>
+            <ul>
+              <li><span>Cha Jing · Lu Yu (760 AD)</span></li>
+              <li><span>Da Guan Cha Lun · Huizong</span></li>
+              <li><span>Cha Shu · Xu Cishu</span></li>
+              <li><button type="button" class="footer__link-btn" data-modal-open="etiquette">Etiquette Guide</button>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Jade Mist Cha Dao · Cultural Archive &amp; Interactive Atlas.</p>
+        <span class="footer__kanji" translate="no">一期一会 · One Time, One Meeting</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ettiquette modal -->
+  <dialog class="modal" id="cultural-modal" aria-labelledby="modal-title">
+    <div class="modal__inner">
+      <div class="modal__top">
+        <span class="modal__eyebrow">Unspoken Etiquette · <span translate="no">茶礼</span></span>
+        <button type="button" class="modal__close" data-modal-close aria-label="Close modal">✕</button>
+      </div>
+
+      <h3 class="modal__title" id="modal-title">The Way of the Tea Guest</h3>
+      <p class="modal__lead">
+        In Chinese tea culture, silent gestures speak louder than words. Three timeless customs observed around the tea
+        table:
+      </p>
+
+      <ul class="modal__list">
+        <li>
+          <strong>Kou Shou (Finger-Tap Bow):</strong> Tap two bent fingers gently on the table when the host pours tea —
+          a
+          silent “thank you” dating back to Emperor Qianlong’s travels.
+        </li>
+        <li>
+          <strong>Seven-Tenths Full:</strong> Cups are filled to 70% capacity, leaving the remaining 30% for friendship,
+          aroma, and warmth.
+        </li>
+        <li>
+          <strong>Appreciating the Vessel:</strong> Hold the warm cup with both hands, admire the clarity of the liquor
+          first, and sip slowly in three breaths.
+        </li>
+      </ul>
+
+      <div class="modal__footer">
+        <span class="modal__seal" translate="no">茶道 · Harmony</span>
+        <button type="button" class="btn btn--primary" data-modal-close>Close Scroll</button>
+      </div>
+    </div>
+  </dialog>
 
   <script type="module" src="/src/main.js"></script>
 </body>

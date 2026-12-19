@@ -3,55 +3,58 @@ import './styles/variables.css';
 import './styles/main.css';
 
 document.addEventListener('DOMContentLoaded', () => {
+  /* Three Dynasties Tabs */
   const dynastyTabs = Array.from(document.querySelectorAll('[data-dynasty-tab]'));
   const dynastyPanels = Array.from(document.querySelectorAll('[data-dynasty-panel]'));
   const tabIndicator = document.querySelector('.timeline-tabs__indicator');
 
-  if (!dynastyTabs.length || !dynastyPanels.length) return;
+  if (dynastyTabs.length && dynastyPanels.length) {
+    const activateDynasty = (index) => {
+      if (tabIndicator) {
+        tabIndicator.style.transform = `translateX(calc(${index * 100}% + ${index * 1}rem))`;
+      }
 
-  const activateDynasty = (index) => {
-    if (tabIndicator) {
-      tabIndicator.style.transform = `translateX(calc(${index * 100}% + ${index * 1}rem))`;
-    }
+      dynastyTabs.forEach((tab, i) => {
+        const isCurrent = i === index;
+        tab.classList.toggle('is-active', isCurrent);
+        tab.setAttribute('aria-selected', String(isCurrent));
+      });
 
-    dynastyTabs.forEach((tab, i) => {
-      const isCurrent = i === index;
-      tab.classList.toggle('is-active', isCurrent);
-      tab.setAttribute('aria-selected', String(isCurrent));
+      dynastyPanels.forEach((panel, i) => {
+        const isCurrent = i === index;
+        panel.classList.toggle('is-active', isCurrent);
+        panel.setAttribute('aria-hidden', String(!isCurrent));
+      });
+    };
+
+    dynastyTabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activateDynasty(index));
     });
+  }
 
-    dynastyPanels.forEach((panel, i) => {
-      const isCurrent = i === index;
-      panel.classList.toggle('is-active', isCurrent);
-      panel.setAttribute('aria-hidden', String(!isCurrent));
-    });
-  };
-
-  dynastyTabs.forEach((tab, index) => {
-    tab.addEventListener('click', () => activateDynasty(index));
-  });
-});
-
-
+  /* Tea Atlas & Sensory Profile */
   const teaTabs = Array.from(document.querySelectorAll('[data-tea-tab]'));
   const teaPanels = Array.from(document.querySelectorAll('[data-tea-panel]'));
   const spectrumFill = document.querySelector('[data-spectrum-fill]');
-  const bowlLiquor = document.querySelector('[data-bowl-liquor]');
+  const sensoryMetrics = ['floral', 'sweet', 'roast', 'body'];
 
   if (teaTabs.length && teaPanels.length) {
     teaTabs.forEach((tab) => {
       tab.addEventListener('click', () => {
         const targetTea = tab.dataset.teaTab;
         const progress = tab.dataset.progress || '0';
-        const liquorColor = tab.dataset.liquor || '#C9D8B6';
 
         if (spectrumFill) {
           spectrumFill.style.width = `${progress}%`;
         }
 
-        if (bowlLiquor) {
-          bowlLiquor.style.setProperty('--liquor-color', liquorColor);
-        }
+        sensoryMetrics.forEach((metric) => {
+          const val = tab.dataset[metric] || '0';
+          const barEl = document.querySelector(`[data-bar-${metric}]`);
+          const textEl = document.querySelector(`[data-val-${metric}]`);
+          if (barEl) barEl.style.width = `${val}%`;
+          if (textEl) textEl.textContent = `${val}%`;
+        });
 
         teaTabs.forEach((btn) => {
           const isCurrent = btn === tab;
@@ -67,3 +70,23 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
+
+    /* Cultural Modal */
+  const modal = document.querySelector('#cultural-modal');
+  const openTriggers = document.querySelectorAll('[data-modal-open]');
+  const closeTriggers = document.querySelectorAll('[data-modal-close]');
+
+  if (modal) {
+    openTriggers.forEach((btn) => {
+      btn.addEventListener('click', () => modal.showModal());
+    });
+
+    closeTriggers.forEach((btn) => {
+      btn.addEventListener('click', () => modal.close());
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.close();
+    });
+  }
+});
