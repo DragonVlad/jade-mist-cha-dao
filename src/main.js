@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-    /* Cultural Modal */
+  /* Cultural Modal */
   const modal = document.querySelector('#cultural-modal');
   const openTriggers = document.querySelectorAll('[data-modal-open]');
   const closeTriggers = document.querySelectorAll('[data-modal-close]');
@@ -87,6 +87,32 @@ document.addEventListener('DOMContentLoaded', () => {
 
     modal.addEventListener('click', (e) => {
       if (e.target === modal) modal.close();
+    });
+  }
+
+  /* Mobile Burger Menu */
+  const burgerBtn = document.querySelector('[data-burger]');
+  const mobileMenu = document.querySelector('#mobile-menu');
+  const menuLinks = document.querySelectorAll('[data-menu-link]');
+
+  if (burgerBtn && mobileMenu) {
+    const toggleMenu = (forceClose = false) => {
+      const isExpanded = burgerBtn.getAttribute('aria-expanded') === 'true';
+      const nextState = forceClose ? false : !isExpanded;
+      burgerBtn.setAttribute('aria-expanded', String(nextState));
+      mobileMenu.hidden = !nextState;
+    };
+
+    burgerBtn.addEventListener('click', () => toggleMenu());
+
+    menuLinks.forEach((link) => {
+      link.addEventListener('click', () => toggleMenu(true));
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !mobileMenu.hidden) {
+        toggleMenu(true);
+      }
     });
   }
 });

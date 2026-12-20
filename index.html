@@ -49,13 +49,32 @@
       <div class="header__actions">
         <span class="header__status">
           <span class="header__dot" aria-hidden="true"></span>
-          <span translate="no">Winter Lineage · 冬藏</span>
+          <span>Winter Lineage · <span translate="no">冬藏</span></span>
         </span>
-        <button type="button" class="btn btn--outline" data-modal-open="etiquette">
+        <button type="button" class="btn btn--outline header__etiquette-btn" data-modal-open="etiquette">
           Tea Etiquette
         </button>
+        <button type="button" class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"
+          data-burger>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
       </div>
-
+    </div>
+    <!-- Мобильное выпадающее меню -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="container mobile-menu__inner" aria-label="Mobile navigation">
+        <ul class="mobile-menu__list">
+          <li><a href="#dynasties" class="mobile-menu__link" data-menu-link>Heritage · Three Dynasties</a></li>
+          <li><a href="#ceremonies" class="mobile-menu__link" data-menu-link>Tea Ceremonies</a></li>
+          <li><a href="#tea-atlas" class="mobile-menu__link" data-menu-link>Six Great Tea Families</a></li>
+          <li><a href="#space" class="mobile-menu__link" data-menu-link>The Tea Pavilion</a></li>
+        </ul>
+        <button type="button" class="btn btn--outline mobile-menu__btn" data-modal-open="etiquette" data-menu-link>
+          Tea Etiquette · <span translate="no">茶礼</span>
+        </button>
+      </nav>
     </div>
   </header>
 
